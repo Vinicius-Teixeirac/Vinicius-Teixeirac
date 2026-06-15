@@ -1,58 +1,71 @@
 # Vinícius Teixeira
 
-PhD candidate in Computer Science at the University of São Paulo (USP), conducting research on representation learning for event data.
+<table>
+<tr>
+<td width="60%" valign="top">
 
-My work lies at the intersection of geometric deep learning, event representation learning, and machine learning for large-scale textual data.
+**PhD Candidate in Computer Science @ University of São Paulo (USP)**
 
-I develop methods and systems that transform unstructured information into structured event representations, enabling predictive and explanatory analysis of real-world phenomena.
+My research lies at the intersection of geometric deep learning, event representation learning, and machine learning for large-scale textual databases. 
 
----
+<br>
 
-## General Interests
-
-* Data Pipelines
-* Data Engineering
-* Data Science
-* Machine Learning Models
-
----
-
-## Tech Stack
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-
-### Machine Learning
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)
-
-### Data Science
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)
-![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square)
-![PyArrow](https://img.shields.io/badge/PyArrow-6E4C13?style=flat-square)
-
-### Graph & Network Analysis
-
-![NetworkX](https://img.shields.io/badge/NetworkX-2C5282?style=flat-square)
-![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square\&logo=neo4j\&logoColor=white)
-
-### Reproducible Research & MLOps
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square\&logo=kubernetes\&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square\&logo=apacheairflow\&logoColor=white)
-![Prefect](https://img.shields.io/badge/Prefect-000000?style=flat-square)
-
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Vinicius-Teixeirac&show_icons=true&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinicius-Teixeirac&layout=compact&hide_border=true" />
+<p>
+<a href="www.linkedin.com/in/vinícius-freitas-82a353206">LinkedIn</a> 
+  <!-- • -->
+<!-- <a href="YOUR_LATTES_URL">Curriculum Lattes</a> •
+<a href="YOUR_SCHOLAR_URL">Google Scholar</a> •
+<a href="YOUR_ORCID_URL">ORCID</a> -->
 </p>
+
+</td>
+
+
+
+<td width="40%" valign="top">
+<p align="center">
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Vinicius-Teixeirac&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=C3D1D9&icon_color=58A6FF" alt="GitHub Stats" /></p>
+</td>
+</tr>
+</table>
+
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔬 Research Areas
+
+* **Artificial Intelligence**
+  * Machine Learning   
+  * Representation Learning
+  * Deep Learning
+    * Geometric Deep Learning 
+* **Event Analysis**
+  * Event Representation Learning   
+  * Large-Scale Event Forecasting 
+  * Event Classification & Extraction
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🛠️ Engineering Interests
+
+* **Data Architecture:** Scalable systems for collecting, storing, and processing large-scale unstructured data.
+* **Data Engineering:** Reproducible pipelines for data acquisition, transformation, and machine learning workflows.
+* **Machine Learning Systems:** Infrastructure for training, evaluating, and deploying machine learning models.
+* **MLOps:** Experiment tracking, workflow orchestration, containerization, and model lifecycle management.
+
+</td>
+</tr>
+</table>
+
+### 💻 Tech Stack
+
+| Languages | ML & Graph Analysis | Data Science | Infra & MLOps |
+| :---: | :---: | :---: | :---: |
+| <img alt="Python" height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/> <img alt="R" height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg"/> <img alt="PostgreSQL" height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"/> | <img alt="PyTorch" height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg"/> <img alt="Scikit-Learn" height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg"/> <img alt="Neo4j" height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg"/><br><br><img src="https://img.shields.io/badge/NetworkX-2C5282?style=flat-square"/> | <img alt="NumPy" height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg"/> <img alt="Pandas" height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"/><br><br><img src="https://img.shields.io/badge/Polars-CD792C?style=flat-square"/> <img src="https://img.shields.io/badge/PyArrow-6E4C13?style=flat-square"/> | <img alt="Docker" height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"/> <img alt="Kubernetes" height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg"/><br><br><img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square"/> <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square"/> <img src="https://img.shields.io/badge/Prefect-000000?style=flat-square"/> |
+
+<br>
