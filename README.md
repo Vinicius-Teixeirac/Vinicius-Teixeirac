@@ -31,36 +31,6 @@ My research lies at the intersection of geometric deep learning, event represent
 
 ---
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔬 Research Areas
-
-* **Artificial Intelligence**
-  * Machine Learning   
-  * Representation Learning
-  * Deep Learning
-    * Geometric Deep Learning 
-* **Event Analysis**
-  * Event Representation Learning   
-  * Large-Scale Event Forecasting 
-  * Event Classification & Extraction
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🛠️ Engineering Interests
-
-* **Data Architecture:** Scalable systems for collecting, storing, and processing large-scale unstructured data.
-* **Data Engineering:** Reproducible pipelines for data acquisition, transformation, and machine learning workflows.
-* **Machine Learning Systems:** Infrastructure for training, evaluating, and deploying machine learning models.
-* **MLOps:** Experiment tracking, workflow orchestration, containerization, and model lifecycle management.
-
-</td>
-</tr>
-</table>
 
 ### 💻 Tech Stack
 
